@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Columns CSS Grid</title>
+<style>
+
+    .grid-container {
+        display: grid;
+        /* 4 columns banane ke liye */
+        grid-template-columns: 1fr 1fr 1fr 1fr; 
+        /* Rows ki height set karne ke liye */
+        grid-template-rows: 150px 150px 150px; 
+        /* Jo gap aapne image mein dikhaya hai */
+        gap: 10px; 
+        background-color: #1a1a3a; /* Dark background */
+        padding: 20px;
+    }
+
+    .item {
+        padding: 20px;
+        color: white;
+        font-weight: bold;
+        border-radius: 4px;
+    }
+
+    /* Specific Items ki positioning */
+
+    .sidebar {
+        background-color: #76ba5a; /* Green */
+        grid-row: 1 / 4; /* Pehli se teesri row tak */
+    }
+
+    .header {
+        background-color: #76ba5a;
+        grid-column: 2 / 4; /* Do columns cover karega */
+    }
+
+    .sidebar-right {
+        background-color: #76ba5a;
+        grid-row: 2 / 4;
+    }
+
+    /* Baaki colors apply karein */
+    .orange1, .orange2 { 
+        background-color: #f5a623; 
+    }
+    .red-small-top, .red-mid, .red-bottom { 
+        background-color: #f03e3e; 
+    }
+</style>
+</head>
+<body>
+
+<div class="grid-container">
+    <div class="item sidebar">1</div>
+    <div class="item header">2</div>
+    <div class="item red-small-top">3</div>
+    <div class="item orange1">4</div>
+    <div class="item red-mid">5</div>
+    <div class="item red-bottom">6</div>
+    <div class="item orange2">7</div>
+    <div class="item sidebar-right">8</div>
+</div>
+
+
+</body>
+</html>
